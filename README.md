@@ -3,6 +3,19 @@
 A **multi-tenant Laravel 12 application** for managing buildings, flats, tenants, and bills.  
 Supports **Super Admins**, **House Owners** with role-based access control using [Spatie Laravel Permission](https://spatie.be/docs/laravel-permission).
 
+
+--- 
+### Online Over View : Go to the link bellow
+https://developer.nexthubz.com/
+
+and use these User credentials to Login So view The Dashboard Panel
+
+### User Credentials
+| Role        | Login Email         | Password   | Abilities    |
+|-------------|---------------------| ---------- | ------------ |
+| Admin       | admin@example.com   | password   | Manage everything |
+| Owner       | test@test.com       | password   | Manage flats, bills, categories |
+
 ---
 
 ### Super Admin
@@ -32,7 +45,7 @@ Supports **Super Admins**, **House Owners** with role-based access control using
 
 
 ---
-## Setup Instructions
+## Local Setup Instructions
 ```bash
 git clone https://github.com/RafsanMahbub0007/multiTenant.git
 
